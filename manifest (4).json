@@ -1,0 +1,32 @@
+{
+  "background_color": "#f4f6f9",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Hon. Junior Musambai For MCA Dandora Area 1",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "short_name": "Junior Musambai",
+  "start_url": "[https://script.google.com/macros/s/AKfycby1iQOVBZ73JUWPnjb53bcHVS9YhbSCp_f1nGshzgn2brmfyAvgyIFg60ozF1ebki14Ag/exec](https://script.google.com/macros/s/AKfycby1iQOVBZ73JUWPnjb53bcHVS9YhbSCp_f1nGshzgn2brmfyAvgyIFg60ozF1ebki14Ag/exec)",
+  "theme_color": "#0f4c81",
+  "icons": [
+    {
+      "src": "https://script.google.com/favicon.ico",
+      "type": "image/x-icon",
+      "sizes": "32x32",
+      "isSquare": true,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 32,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ],
+  "id": "/?source=pwa",
+  "description": "Official Voter &amp; Supporter Registration App for Hon. Junior Musambai - MCA Dandora Area 1.",
+  "lang": "en",
+  "categories": [
+    "government"
+  ]
+}

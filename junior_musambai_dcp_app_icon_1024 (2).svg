@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#073B9B"/>
+      <stop offset="1" stop-color="#061D5D"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE66D"/>
+      <stop offset="1" stop-color="#F5B800"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="210" fill="url(#bg)"/>
+  <rect x="54" y="54" width="916" height="916" rx="170" fill="none" stroke="url(#gold)" stroke-width="24"/>
+  <circle cx="512" cy="360" r="230" fill="#FFFFFF"/>
+  <path d="M330 370 L465 270 L535 330 L690 205 L650 370 L565 430 L470 390 L390 455 Z" fill="#08783E"/>
+  <path d="M410 310 Q470 235 545 290 Q605 330 650 270 Q625 385 520 420 Q430 410 410 310Z" fill="#08783E"/>
+  <text x="512" y="660" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="210" font-weight="900" fill="#FFFFFF">DCP</text>
+  <path d="M260 735 H764 L720 850 H304 Z" fill="url(#gold)"/>
+  <text x="512" y="815" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="800" fill="#061D5D">MCA</text>
+  <text x="512" y="920" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF">DANDORA AREA 1</text>
+</svg>
